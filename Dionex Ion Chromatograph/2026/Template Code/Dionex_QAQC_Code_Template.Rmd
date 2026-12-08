@@ -55,11 +55,11 @@ lapply(c(
   
 ##Fix samples that were entered incorrectly - PLEASE CHANGE
   #Enter samples to remove
-  samples_to_remove <- c(NA)
+  samples_to_remove <- c("NA")
   
   #Enter IDs to change
-  sample_ID <- c(NA)
-  New_IDs <- c(NA)
+  sample_ID <- c("NA")
+  New_IDs <- c("NA")
   IDs_to_change <- data.frame(sample_ID, New_IDs)
 
 ##### Project-specific R Scripts ####
