@@ -1,0 +1,346 @@
+"","Project","Region","Site","Zone","Replicate","Depth_cm","Sample_ID","Year","Month","Day","Time","Time_Zone","SO4_ppm","SO4_Conc_mM","SO4_Conc_flag","SO4_QAQC_flag","Cl_ppm","Cl_Conc_mM","Cl_Conc_flag","Cl_QAQC_flag","salinity","Field_notes","Run_notes","Analysis_rundate"
+"1","COMPASS:Synoptic","CB","GCW","UP","A",10,"GCW_202609_UP_LYSA_10CM",2026,9,23,"1312","EDT",0.882,0.0275109170305677,"Within_Range","",2.928,0.0825952045133991,"Within_Range","",0.005316896,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"2","COMPASS:Synoptic","CB","GCW","TR","A",10,"GCW_202609_TR_LYSA_10CM",2026,9,23,"1238","EDT",39.7853,1.24096381784155,"Within_Range","",149.408,4.21461212976022,"Within_Range","",0.270006256,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"3","COMPASS:Synoptic","CB","GCW","TR","A",20,"GCW_202609_TR_LYSA_20CM",2026,9,23,"1240","EDT",30.2644,0.943992514036182,"Within_Range","",136.1805,3.84148095909732,"Within_Range","",0.2461041635,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"4","COMPASS:Synoptic","CB","GCW","TR","A",45,"GCW_202609_TR_LYSA_45CM",2026,9,23,"1243","EDT",3.0869,0.0962850904553961,"Within_Range","",181.702,5.12558533145275,"Within_Range","",0.328361514,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"5","COMPASS:Synoptic","CB","GCW","TR","B",10,"GCW_202609_TR_LYSB_10CM",2026,9,23,"1245","EDT",81.3531,2.53752651278852,"Within_Range","",1052.4599,29.6885726375176,"Within_Range","",1.9018210393,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"6","COMPASS:Synoptic","CB","GCW","TR","B",20,"GCW_202609_TR_LYSB_20CM",2026,9,23,"1248","EDT",86.6323,2.70219276356831,"Within_Range","",1265.3656,35.6943751763047,"Within_Range","",2.2865416392,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"7","COMPASS:Synoptic","CB","GCW","TR","B",45,"GCW_202609_TR_LYSB_45CM",2026,9,23,"1250","EDT",42.7866,1.33457891453525,"Within_Range","",2177.0392,61.4115430183357,"Within_Range","",3.9339358344,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"8","COMPASS:Synoptic","CB","GCW","TR","C",10,"GCW_202609_TR_LYSC_10CM",2026,9,23,"1253","EDT",66.7695,2.08264192139738,"Within_Range","",532.3527,15.0170014104372,"Within_Range","",0.9619873289,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"9","COMPASS:Synoptic","CB","GCW","TR","C",20,"GCW_202609_TR_LYSC_20CM",2026,9,23,"1256","EDT",91.5767,2.85641609482221,"Within_Range","",918.8331,25.9191283497884,"Within_Range","",1.6603574117,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"10","COMPASS:Synoptic","CB","GCW","TR","C",45,"GCW_202609_TR_LYSC_45CM",2026,9,23,"1259","EDT",33.5984,1.04798502807236,"Within_Range","",1813.9221,51.1684654442877,"Within_Range","",3.2777832347,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"11","COMPASS:Synoptic","CB","GCW","WC","A",10,"GCW_202609_WC_LYSA_10CM",2026,9,23,"1117","EDT",474.1378,14.7890767311291,"Within_Range","",6711.8961,189.334163610719,"Within_Range","",12.1284222527,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"12","COMPASS:Synoptic","CB","GCW","WC","A",20,"GCW_202609_WC_LYSA_20CM",2026,9,23,"1121","EDT",513.2414,16.0087772925764,"Within_Range","",6809.0779,192.075540197461,"Within_Range","",12.3040297653,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"13","COMPASS:Synoptic","CB","GCW","WC","A",45,"GCW_202609_WC_LYSA_45CM",2026,9,23,"1126","EDT",231.1047,7.20850592638802,"Within_Range","",5893.0204,166.234708039492,"Within_Range","",10.6487138628,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"14","COMPASS:Synoptic","CB","GCW","WC","B",10,"GCW_202609_WC_LYSB_10CM",2026,9,23,"1135","EDT",544.14,16.9725514660012,"Within_Range","",6806.4701,192.001977433004,"Within_Range","",12.2993174707,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"15","COMPASS:Synoptic","CB","GCW","WC","B",20,"GCW_202609_WC_LYSB_20CM",2026,9,23,"1140","EDT",443.1461,13.8223986275733,"Within_Range","",5992.7389,169.047641748942,"Within_Range","",10.8289051923,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"16","COMPASS:Synoptic","CB","GCW","WC","B",45,"GCW_202609_WC_LYSB_45CM",2026,9,23,"1146","EDT",510.6362,15.9275171553337,"Within_Range","",5999.6785,169.243399153738,"Within_Range","",10.8414450495,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"17","COMPASS:Synoptic","CB","GCW","WC","C",10,"GCW_202609_WC_LYSC_10CM",2026,9,23,"1150","EDT",802.8108,25.0408858390518,"Within_Range","",7554.4818,213.102448519041,"Within_Range","",13.6509746126,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"18","COMPASS:Synoptic","CB","GCW","WC","C",20,"GCW_202609_WC_LYSC_20CM",2026,9,23,"1153","EDT",794.4095,24.7788365564566,"Within_Range","",7461.9304,210.491689703808,"Within_Range","",13.4837342328,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"19","COMPASS:Synoptic","CB","GCW","WC","C",45,"GCW_202609_WC_LYSC_45CM",2026,9,23,"1156","EDT",486.4059,15.1717373674361,"Within_Range","",5841.7393,164.7881325811,"Within_Range","",10.5560489151,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"20","COMPASS:Synoptic","CB","GCW","SW","A",0,"GCW_202609_SW_A",2026,9,23,"1039","EDT",908.4679,28.3364909544604,"Within_Range","",6748.8001,190.375179125529,"Within_Range","",12.1951077807,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"21","COMPASS:Synoptic","CB","GCW","SW","B",0,"GCW_202609_SW_B",2026,9,23,"1039","EDT",911.0119,28.4158421709295,"Within_Range","",6771.5903,191.018062059238,"Within_Range","",12.2362896721,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"22","COMPASS:Synoptic","CB","GCW","SW","C",0,"GCW_202609_SW_C",2026,9,23,"1039","EDT",906.5829,28.2776949469744,"Within_Range","",6738.8158,190.093534555712,"Within_Range","",12.1770661506,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"23","COMPASS:Synoptic","CB","MSM","UP","A",10,"MSM_202609_UP_LYSA_10CM",2026,9,30,"1429","EDT",219.5451,6.84794447910168,"Within_Range","",2079.1545,58.6503385049365,"Within_Range","",3.7570581815,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"24","COMPASS:Synoptic","CB","MSM","UP","A",20,"MSM_202609_UP_LYSA_20CM",2026,9,30,"1432","EDT",216.4074,6.75007485963818,"Within_Range","",2121.4729,59.8440874471086,"Within_Range","",3.8335275303,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"25","COMPASS:Synoptic","CB","MSM","UP","A",45,"MSM_202609_UP_LYSA_45CM",2026,9,30,"1436","EDT",216.6362,6.75721147847785,"Within_Range","",2565.7363,72.3762002820874,"Within_Range","",4.6363114941,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"26","COMPASS:Synoptic","CB","MSM","UP","B",10,"MSM_202609_UP_LYSB_10CM",2026,9,30,"1438","EDT",213.7817,6.6681752963194,"Within_Range","",2297.7285,64.8160366713681,"Within_Range","",4.1520213995,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"27","COMPASS:Synoptic","CB","MSM","UP","B",20,"MSM_202609_UP_LYSB_20CM",2026,9,30,"1442","EDT",228.1694,7.11694946974423,"Within_Range","",2365.9479,66.7404203102962,"Within_Range","",4.2752938553,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"28","COMPASS:Synoptic","CB","MSM","UP","B",45,"MSM_202609_UP_LYSB_45CM",2026,9,30,"1445","EDT",309.2275,9.64527448533999,"Within_Range","",2937.8645,82.8734696755994,"Within_Range","",5.3087471515,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"29","COMPASS:Synoptic","CB","MSM","UP","C",10,"MSM_202609_UP_LYSC_10CM",2026,9,30,"1449","EDT",175.4088,5.47126637554585,"Within_Range","",1792.6458,50.568287729196,"Within_Range","",3.2393369606,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"30","COMPASS:Synoptic","CB","MSM","UP","C",20,"MSM_202609_UP_LYSC_20CM",2026,9,30,"1451","EDT",191.0957,5.96056456643793,"Within_Range","",1900.5876,53.6131904090268,"Within_Range","",3.4343877932,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"31","COMPASS:Synoptic","CB","MSM","UP","C",45,"MSM_202609_UP_LYSC_45CM",2026,9,30,"1453","EDT",221.7031,6.91525577043044,"Within_Range","",2403.522,67.8003385049365,"Within_Range","",4.343190254,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"32","COMPASS:Synoptic","CB","MSM","TR","A",10,"MSM_202609_TR_LYSA_10CM",2026,9,30,"1157","EDT",1038.393,32.3890517779164,"adl","",8664.8561,244.424713681241,"Within_Range","",15.6574209727,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"33","COMPASS:Synoptic","CB","MSM","TR","A",20,"MSM_202609_TR_LYSA_20CM",2026,9,30,"1202","EDT",1029.0835,32.0986743605739,"adl","",7848.9751,221.4097348378,"Within_Range","",14.1831240057,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"34","COMPASS:Synoptic","CB","MSM","TR","A",45,"MSM_202609_TR_LYSA_45CM",2026,9,30,"1236","EDT",716.8353,22.3591796631316,"Within_Range","",6220.9062,175.483954866008,"Within_Range","",11.2412035034,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"35","COMPASS:Synoptic","CB","MSM","TR","B",10,"MSM_202609_TR_LYSB_10CM",2026,9,30,"1206","EDT",1015.7832,31.6838178415471,"adl","",8583.0755,242.11778561354,"Within_Range","",15.5096434285,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"36","COMPASS:Synoptic","CB","MSM","TR","B",20,"MSM_202609_TR_LYSB_20CM",2026,9,30,"1209","EDT",479.6111,14.9597972551466,"Within_Range","",6524.4935,184.047771509168,"Within_Range","",11.7897857545,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"37","COMPASS:Synoptic","CB","MSM","TR","B",45,"MSM_202609_TR_LYSB_45CM",2026,9,30,"1212","EDT",530.1459,16.5360542732377,"Within_Range","",6391.4834,180.295723554302,"Within_Range","",11.5494365038,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"38","COMPASS:Synoptic","CB","MSM","TR","C",10,"MSM_202609_TR_LYSC_10CM",2026,9,30,"1215","EDT",1059.7162,33.0541547099189,"adl","",8987.6362,253.529935119887,"Within_Range","",16.2406846134,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"39","COMPASS:Synoptic","CB","MSM","TR","C",20,"MSM_202609_TR_LYSC_20CM",2026,9,30,"1218","EDT",974.2026,30.3868558951965,"Within_Range","",8748.0544,246.771633286319,"Within_Range","",15.8077603008,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"40","COMPASS:Synoptic","CB","MSM","TR","C",45,"MSM_202609_TR_LYSC_45CM",2026,9,30,"1220","EDT",737.8482,23.014603867748,"Within_Range","",7168.9291,202.226490832158,"Within_Range","",12.9542808837,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"41","COMPASS:Synoptic","CB","MSM","WC","A",10,"MSM_202609_WC_LYSA_10CM",2026,9,30,"1305","EDT",1171.9481,36.5548378041173,"Within_Range","",9969.6677,281.23181100141,"Within_Range","",18.0152155339,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"42","COMPASS:Synoptic","CB","MSM","WC","A",20,"MSM_202609_WC_LYSA_20CM",2026,9,30,"1310","EDT",1057.7189,32.9918558951965,"Within_Range","",9732.0686,274.52943864598,"Within_Range","",17.5858739602,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"43","COMPASS:Synoptic","CB","MSM","WC","A",45,"MSM_202609_WC_LYSA_45CM",2026,9,30,"1313","EDT",86.1621,2.68752651278852,"Within_Range","",8487.673,239.426600846262,"Within_Range","",15.337251111,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"44","COMPASS:Synoptic","CB","MSM","WC","B",10,"MSM_202609_WC_LYSB_10CM",2026,9,30,"1316","EDT",769.9808,24.0168683718029,"Within_Range","",9753.1477,275.124053596615,"Within_Range","",17.6239638939,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"45","COMPASS:Synoptic","CB","MSM","WC","B",20,"MSM_202609_WC_LYSB_20CM",2026,9,30,"1319","EDT",782.1447,24.3962788521522,"Within_Range","",9497.9972,267.926578279267,"Within_Range","",17.1629069404,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"46","COMPASS:Synoptic","CB","MSM","WC","C",10,"MSM_202609_WC_LYSC_10CM",2026,9,30,"1324","EDT",780.4143,24.3423050530256,"Within_Range","",10037.2862,283.139244005642,"Within_Range","",18.1374021634,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"47","COMPASS:Synoptic","CB","MSM","WC","C",20,"MSM_202609_WC_LYSC_20CM",2026,9,30,"1326","EDT",738.0336,23.0203867747973,"Within_Range","",9671.9265,272.832905500705,"Within_Range","",17.4771971855,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"48","COMPASS:Synoptic","CB","MSM","WC","C",45,"MSM_202609_WC_LYSC_45CM",2026,9,30,"1330","EDT",148.7243,4.63893636930755,"Within_Range","",7958.0405,224.486332863188,"Within_Range","",14.3802051835,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"49","COMPASS:Synoptic","CB","MSM","SW","A",0,"MSM_202609_SW_A",2026,9,30,"1130","EDT",1263.4484,39.4088708671241,"Within_Range","",9262.6949,261.288995768688,"Within_Range","",16.7377156843,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"50","COMPASS:Synoptic","CB","MSM","SW","B",0,"MSM_202609_SW_B",2026,9,30,"1140","EDT",1224.6746,38.1994572676232,"Within_Range","",8965.0221,252.892019746121,"Within_Range","",16.1998209347,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"51","COMPASS:Synoptic","CB","MSM","SW","C",0,"MSM_202609_SW_C",2026,9,30,"1145","EDT",1291.0413,40.269535246413,"Within_Range","",9462.5997,266.928059238364,"Within_Range","",17.0989436579,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"52","COMPASS:Synoptic","CB","GWI","UP","A",10,"GWI_202609_UP_LYSA_10CM",2026,9,16,"1310","EDT",47.0167,1.46652214597629,"Within_Range","",39.2715,1.10779971791255,"Within_Range","",0.0709896005,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"53","COMPASS:Synoptic","CB","GWI","UP","A",20,"GWI_202609_UP_LYSA_20CM",2026,9,16,"1313","EDT",64.1215,2.00004678727386,"Within_Range","",51.5812,1.45504090267983,"Within_Range","",0.0932332284,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"54","COMPASS:Synoptic","CB","GWI","UP","B",10,"GWI_202609_UP_LYSB_10CM",2026,9,16,"1317","EDT",18.2701,0.569872114784779,"Within_Range","",52.6259,1.48451057827927,"Within_Range","",0.0951210013,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"55","COMPASS:Synoptic","CB","GWI","UP","B",45,"GWI_202609_UP_LYSB_45CM",2026,9,16,"1321","EDT",46.6062,1.45371802869619,"Within_Range","",23.5184,0.663424541607898,"Within_Range","",0.0425237488,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"56","COMPASS:Synoptic","CB","GWI","UP","C",20,"GWI_202609_UP_LYSC_20CM",2026,9,16,"1329","EDT",47.2751,1.47458203368684,"Within_Range","",22.6995,0.640324400564175,"Within_Range","",0.0410439965,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"57","COMPASS:Synoptic","CB","GWI","UP","C",45,"GWI_202609_UP_LYSC_45CM",2026,9,16,"1331","EDT",3.3165,0.103446662507798,"Within_Range","",62.402,1.76028208744711,"Within_Range","",0.112786414,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"58","COMPASS:Synoptic","CB","GWI","TR","A",10,"GWI_202609_TR_LYSA_10CM",2026,9,16,"1234","EDT",57.932,1.80698689956332,"Within_Range","",28.2493,0.796877291960508,"Within_Range","",0.0510724851,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"59","COMPASS:Synoptic","CB","GWI","TR","A",20,"GWI_202609_TR_LYSA_20CM",2026,9,16,"1237","EDT",1.3928,0.0434435433562071,"Within_Range","",52.0657,1.46870803949224,"Within_Range","",0.0941087199,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"60","COMPASS:Synoptic","CB","GWI","TR","B",10,"GWI_202609_TR_LYSB_10CM",2026,9,16,"1241","EDT",109.6041,3.41871802869619,"Within_Range","",854.9152,24.1160846262341,"Within_Range","",1.5448577664,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"61","COMPASS:Synoptic","CB","GWI","TR","B",45,"GWI_202609_TR_LYSB_45CM",2026,9,16,"1245","EDT",63.7719,1.98914223331254,"Within_Range","",620.2199,17.4956248236953,"Within_Range","",1.1207633593,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"62","COMPASS:Synoptic","CB","GWI","TR","C",10,"GWI_202609_TR_LYSC_10CM",2026,9,16,"1248","EDT",3.1086,0.0969619463505926,"Within_Range","",93.9068,2.64899294781382,"Within_Range","",0.1697155876,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"63","COMPASS:Synoptic","CB","GWI","TR","C",20,"GWI_202609_TR_LYSC_20CM",2026,9,16,"1250","EDT",34.3078,1.07011228945727,"Within_Range","",54.9639,1.55046262341326,"Within_Range","",0.0993457673,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"64","COMPASS:Synoptic","CB","GWI","TR","C",45,"GWI_202609_TR_LYSC_45CM",2026,9,16,"1253","EDT",3.7533,0.117071116656269,"Within_Range","",39.4692,1.11337658674189,"Within_Range","",0.0713468444,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"65","COMPASS:Synoptic","CB","GWI","WC","A",10,"GWI_202609_WC_LYSA_10CM",2026,9,16,"1139","EDT",1.4241,0.0444198378041173,"Within_Range","",38.5695,1.08799717912553,"Within_Range","",0.0697210865,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"66","COMPASS:Synoptic","CB","GWI","WC","A",20,"GWI_202609_WC_LYSA_20CM",2026,9,16,"1143","EDT",585.8925,18.2748752339364,"Within_Range","",4350.2452,122.714956276446,"Within_Range","",7.8609190764,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"67","COMPASS:Synoptic","CB","GWI","WC","A",45,"GWI_202609_WC_LYSA_45CM",2026,9,16,"1145","EDT",369.288,11.5186525265128,"Within_Range","",3153.2131,88.9481833568406,"Within_Range","",5.6978820717,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"68","COMPASS:Synoptic","CB","GWI","WC","B",10,"GWI_202609_WC_LYSB_10CM",2026,9,16,"1148","EDT",135.9006,4.23894572676232,"Within_Range","",2169.3391,61.1943328631876,"Within_Range","",3.9200217537,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"69","COMPASS:Synoptic","CB","GWI","WC","B",20,"GWI_202609_WC_LYSB_20CM",2026,9,16,"1151","EDT",1039.0727,32.4102526512788,"Within_Range","",10183.1262,287.253207334274,"Within_Range","",18.4009350434,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"70","COMPASS:Synoptic","CB","GWI","WC","B",45,"GWI_202609_WC_LYSB_45CM",2026,9,16,"1154","EDT",91.0421,2.83974111041797,"Within_Range","",7572.1754,213.601562764457,"Within_Range","",13.6829469478,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"71","COMPASS:Synoptic","CB","GWI","WC","C",10,"GWI_202609_WC_LYSC_10CM",2026,9,16,"1157","EDT",1.144,0.035683094198378,"Within_Range","",5389.0483,152.018287729196,"Within_Range","",9.7380362781,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"72","COMPASS:Synoptic","CB","GWI","WC","C",20,"GWI_202609_WC_LYSC_20CM",2026,9,16,"1200","EDT",212.7636,6.6364192139738,"Within_Range","",8383.5876,236.490482369535,"Within_Range","",15.1491687932,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"73","COMPASS:Synoptic","CB","GWI","WC","C",45,"GWI_202609_WC_LYSC_45CM",2026,9,16,"1204","EDT",836.5486,26.0932189644417,"Within_Range","",9686.5357,273.245012693935,"Within_Range","",17.5035960099,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"74","COMPASS:Synoptic","CB","GWI","SW","A",0,"GWI_202609_SW_A",2026,9,16,"1118","EDT",0,0,"bdl","",5145.6803,145.153181946403,"Within_Range","",9.2982703021,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"75","COMPASS:Synoptic","CB","GWI","SW","B",0,"GWI_202609_SW_B",2026,9,16,"1118","EDT",1323.5003,41.2819806612601,"Within_Range","",12023.0587,339.155393511989,"Within_Range","",21.7256930709,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"76","COMPASS:Synoptic","CB","GWI","SW","C",0,"GWI_202609_SW_C",2026,9,16,"1118","EDT",16.4036,0.511653150343107,"Within_Range","",7616.4185,214.849605077574,"Within_Range","",13.7628942295,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"77","COMPASS:Synoptic","CB","SWH","UP","A",10,"SWH_202609_UP_LYSA_10CM",2026,9,17,"1312","EDT",27.1573,0.847077354959451,"Within_Range","",1890.7222,53.3348998589563,"Within_Range","",3.4165610154,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"78","COMPASS:Synoptic","CB","SWH","UP","A",20,"SWH_202609_UP_LYSA_20CM",2026,9,17,"1314","EDT",216.4115,6.7502027448534,"Within_Range","",2820.288,79.5567842031029,"Within_Range","",5.096286416,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"79","COMPASS:Synoptic","CB","SWH","UP","A",45,"SWH_202609_UP_LYSA_45CM",2026,9,17,"1317","EDT",1.4463,0.0451122894572676,"Within_Range","",1641.5857,46.307071932299,"Within_Range","",2.9663713599,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"80","COMPASS:Synoptic","CB","SWH","UP","B",10,"SWH_202609_UP_LYSB_10CM",2026,9,17,"1320","EDT",158.6019,4.94703368683718,"Within_Range","",2746.4237,77.4731650211565,"Within_Range","",4.9628136259,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"81","COMPASS:Synoptic","CB","SWH","UP","B",20,"SWH_202609_UP_LYSB_20CM",2026,9,17,"1323","EDT",7.8792,0.245764192139738,"Within_Range","",2164.882,61.0686036671368,"Within_Range","",3.911967774,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"82","COMPASS:Synoptic","CB","SWH","UP","B",45,"SWH_202609_UP_LYSB_45CM",2026,9,17,"1328","EDT",1.3738,0.0428509045539613,"Within_Range","",1767.9443,49.8714894217207,"Within_Range","",3.1947013501,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"83","COMPASS:Synoptic","CB","SWH","UP","C",20,"SWH_202609_UP_LYSC_20CM",2026,9,17,"1332","EDT",146.1696,4.55925140361822,"Within_Range","",2773.063,78.2246262341326,"Within_Range","",5.010950841,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"84","COMPASS:Synoptic","CB","SWH","UP","C",45,"SWH_202609_UP_LYSC_45CM",2026,9,17,"1334","EDT",0,0,"bdl","",1505.2078,42.4600225669958,"Within_Range","",2.7199364946,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"85","COMPASS:Synoptic","CB","SWH","SWAMP","A",10,"SWH_202609_SWAMP_LYSA_10CM",2026,9,17,"926","EDT",392.622,12.2464753587024,"Within_Range","",2971.4344,83.8204344146685,"Within_Range","",5.3694079608,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"86","COMPASS:Synoptic","CB","SWH","SWAMP","A",20,"SWH_202609_SWAMP_LYSA_20CM",2026,9,17,"1229","EDT",392.907,12.2553649407361,"Within_Range","",2970.0049,83.7801100141044,"Within_Range","",5.3668248543,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"87","COMPASS:Synoptic","CB","SWH","SWAMP","A",45,"SWH_202609_SWAMP_LYSA_45CM",2026,9,17,"1232","EDT",391.3419,12.206547099189,"Within_Range","",2961.0263,83.5268349788434,"Within_Range","",5.3506005241,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"88","COMPASS:Synoptic","CB","SWH","SWAMP","B",10,"SWH_202609_SWAMP_LYSB_10CM",2026,9,17,"1235","EDT",483.6852,15.0868746101061,"Within_Range","",3993.7578,112.658894217207,"Within_Range","",7.2167463446,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"89","COMPASS:Synoptic","CB","SWH","SWAMP","B",20,"SWH_202609_SWAMP_LYSB_20CM",2026,9,17,"1238","EDT",310.4118,9.68221459762944,"Within_Range","",2528.434,71.3239492242595,"Within_Range","",4.568906238,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"90","COMPASS:Synoptic","CB","SWH","SWAMP","B",45,"SWH_202609_SWAMP_LYSB_45CM",2026,9,17,"1241","EDT",309.3351,9.64863069245165,"Within_Range","",2431.9132,68.6012186177715,"Within_Range","",4.3944931524,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"91","COMPASS:Synoptic","CB","SWH","SWAMP","C",10,"SWH_202609_SWAMP_LYSC_10CM",2026,9,17,"1250","EDT",320.215,9.98799126637554,"Within_Range","",2627.43,74.1165021156558,"Within_Range","",4.74779201,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"92","COMPASS:Synoptic","CB","SWH","SWAMP","C",20,"SWH_202609_SWAMP_LYSC_20CM",2026,9,17,"1256","EDT",382.6401,11.9351247660636,"Within_Range","",3090.5658,87.1809816643159,"Within_Range","",5.5846784006,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"93","COMPASS:Synoptic","CB","SWH","SWAMP","C",45,"SWH_202609_SWAMP_LYSC_45CM",2026,9,17,"1258","EDT",258.5363,8.06413911416095,"Within_Range","",2038.7783,57.5113765867419,"Within_Range","",3.6840983881,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"94","COMPASS:Synoptic","CB","SWH","TR","A",10,"SWH_202609_TR_LYSA_10CM",2026,9,15,"1454","EDT",1000.4208,31.2046412975671,"adl","",6707.4862,189.209765867419,"Within_Range","",12.1204535634,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"95","COMPASS:Synoptic","CB","SWH","TR","A",20,"SWH_202609_TR_LYSA_20CM",2026,9,15,"1456","EDT",636.3742,19.8494759825327,"Within_Range","",7154.3538,201.815339915374,"Within_Range","",12.9279433166,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"96","COMPASS:Synoptic","CB","SWH","TR","A",45,"SWH_202609_TR_LYSA_45CM",2026,9,15,"1457","EDT",1123.0367,35.0292170929507,"adl","",7388.0987,208.408990126939,"Within_Range","",13.3503203509,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"97","COMPASS:Synoptic","CB","SWH","TR","B",10,"SWH_202609_TR_LYSB_10CM",2026,9,15,"1502","EDT",666.2179,20.7803462258266,"Within_Range","",5292.2144,149.286724964739,"Within_Range","",9.5630574208,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"98","COMPASS:Synoptic","CB","SWH","TR","B",20,"SWH_202609_TR_LYSB_20CM",2026,9,15,"1504","EDT",1062.8442,33.1517217716781,"adl","",7138.5216,201.368733427362,"Within_Range","",12.8993345312,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"99","COMPASS:Synoptic","CB","SWH","TR","B",45,"SWH_202609_TR_LYSB_45CM",2026,9,15,"1506","EDT",938.4463,29.271562694947,"Within_Range","",6489.9555,183.073497884344,"Within_Range","",11.7273755885,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"100","COMPASS:Synoptic","CB","SWH","TR","C",10,"SWH_202609_TR_LYSC_10CM",2026,9,15,"1510","EDT",561.2154,17.5051590767311,"Within_Range","",5032.707,141.96634696756,"Within_Range","",9.094127549,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"101","COMPASS:Synoptic","CB","SWH","TR","C",10,"SWH_202609_TR_LYSC_10CM",2026,9,15,"1510","EDT",561.2154,17.5051590767311,"Within_Range","",4936.239,139.245105782793,"Within_Range","",8.919809873,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"102","COMPASS:Synoptic","CB","SWH","TR","C",10,"SWH_202609_TR_LYSC_10CM",2026,9,15,"1510","EDT",551.4397,17.2002401746725,"Within_Range","",5032.707,141.96634696756,"Within_Range","",9.094127549,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"103","COMPASS:Synoptic","CB","SWH","TR","C",10,"SWH_202609_TR_LYSC_10CM",2026,9,15,"1510","EDT",551.4397,17.2002401746725,"Within_Range","",4936.239,139.245105782793,"Within_Range","",8.919809873,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"104","COMPASS:Synoptic","CB","SWH","TR","C",20,"SWH_202609_TR_LYSC_20CM",2026,9,15,"1514","EDT",610.0864,19.029519650655,"Within_Range","",4179.1618,117.88890832158,"Within_Range","",7.5517713726,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"105","COMPASS:Synoptic","CB","SWH","TR","C",45,"SWH_202609_TR_LYSC_45CM",2026,9,15,"1517","EDT",597.9778,18.6518340611354,"Within_Range","",4265.2624,120.317698166432,"Within_Range","",7.7073551568,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"106","COMPASS:Synoptic","CB","SWH","WC","A",10,"SWH_202609_WC_LYSA_10CM",2026,9,15,"1315","EDT",429.1255,13.3850748596382,"Within_Range","",3426.2834,96.6511537376587,"Within_Range","",6.1913201038,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"107","COMPASS:Synoptic","CB","SWH","WC","A",45,"SWH_202609_WC_LYSA_45CM",2026,9,15,"1321","EDT",565.218,17.6300062383032,"Within_Range","",4261.194,120.20293370945,"Within_Range","",7.700003558,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"108","COMPASS:Synoptic","CB","SWH","WC","B",10,"SWH_202609_WC_LYSB_10CM",2026,9,15,"1324","EDT",605.3442,18.8816032439177,"Within_Range","",4299.6723,121.288358251058,"Within_Range","",7.7695338461,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"109","COMPASS:Synoptic","CB","SWH","WC","B",20,"SWH_202609_WC_LYSB_20CM",2026,9,15,"1329","EDT",428.1105,13.3534154709919,"Within_Range","",3852.0774,108.662267983075,"Within_Range","",6.9607298618,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"110","COMPASS:Synoptic","CB","SWH","WC","B",45,"SWH_202609_WC_LYSB_45CM",2026,9,15,"1327","EDT",659.9979,20.5863349968808,"Within_Range","",4522.7089,127.579940761636,"Within_Range","",8.1725609823,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"111","COMPASS:Synoptic","CB","SWH","WC","C",10,"SWH_202609_WC_LYSC_10CM",2026,9,15,"1332","EDT",678.985,21.1785714285714,"Within_Range","",4592.316,129.543469675599,"Within_Range","",8.298341012,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"112","COMPASS:Synoptic","CB","SWH","WC","C",45,"SWH_202609_WC_LYSC_45CM",2026,9,15,"1337","EDT",420.7519,13.1238895820337,"Within_Range","",3710.4927,104.668341325811,"Within_Range","",6.7048863089,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"113","COMPASS:Synoptic","CB","SWH","SW","A",0,"SWH_202609_SW_A",2026,9,15,"1253","EDT",471.2038,14.697560823456,"Within_Range","",3408.9225,96.1614245416079,"Within_Range","",6.1599489575,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"114","COMPASS:Synoptic","CB","SWH","SW","B",0,"SWH_202609_SW_B",2026,9,15,"1253","EDT",474.4397,14.7984934497817,"Within_Range","",3451.9731,97.3758279266573,"Within_Range","",6.2377413917,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03
+"115","COMPASS:Synoptic","CB","SWH","SW","C",0,"SWH_202609_SW_C",2026,9,15,"1253","EDT",473.3333,14.7639831565814,"Within_Range","",3431.8056,96.806928067701,"Within_Range","",6.2012987192,NA,"One Cl check standard and one duplicate were off, unsure why. 
+  Some samples were adl but only very slightly over the standard curve (20.1-22 versus 20 as the highest standard). 
+  ",2026-11-03

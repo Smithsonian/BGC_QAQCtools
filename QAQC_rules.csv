@@ -1,0 +1,9 @@
+Instrument,Check,Rule
+Dionex Ion Chromatograph,R squared of standard curve,Greater than 0.98
+Dionex Ion Chromatograph,maximum cv allowed for sulfate check standards,10
+Dionex Ion Chromatograph,maximum cv allowed for chloride check standards,5
+Dionex Ion Chromatograph,maximum perc diff allowed for check standards,15
+Dionex Ion Chromatograph,maximum percent difference allowed for duplicates,10
+Dionex Ion Chromatograph,maximum percent recovery of SO4 allowed in spiked samples,120
+Dionex Ion Chromatograph,minimum percent recovery of SO4 allowed in spiked samples,80
+Dionex Ion Chromatograph,"if less than this percent of samples pass a check, a flag is added",80
