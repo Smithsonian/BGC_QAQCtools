@@ -111,7 +111,7 @@ Log_path <- file.path(BGC_QAQCtools_repo, path_within_repo)
   chk_flag_std_s = 10         #this is the maximum cv allowed for sulfate check standards
   chk_flag_std_cl = 5         #this is the maximum cv allowed for chloride check standards
   chk_flag_std_perc = 15      #this is the maximum perc diff allowed for check standards
-  chk_flag_dups = 10          #this is the maximum cv allowed for duplicates
+  chk_flag_dups = 10          #this is the maximum perc diff allowed for duplicates
   high_recovery_cutoff = 120  #this is the maximum percent recovery of SO4 allowed in spiked samples
   low_recovery_cutoff = 80    #this is the minimum percent recovery of SO4 allowed in spiked samples
   chks_flag = 80              #if less than this percent of samples pass a check, a flag is added
